@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:312E81,100:2563EB&height=200&section=header&text=Mihret%20Habtamu&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="Mihret Habtamu header banner" />
+<img src="./assets/header-banner.png" width="100%" alt="Mihret Habtamu — Software Engineer | Full-Stack Developer" />
 
 <a href="https://github.com/Mercanopy">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=1000&color=60A5FA&center=true&vCenter=true&width=620&lines=Backend+%26+System+Architecture;Full-Stack+Web+%26+Mobile+Developer;Spring+Boot+%7C+Next.js+%7C+Flutter;Exploring+AI+%26+Machine+Learning" alt="Typing SVG" />
@@ -31,7 +31,6 @@
 Software Engineer and Full-Stack Developer at **Dire Dawa University**, passionate about backend engineering, system design, and building reliable, scalable applications.
 
 - 🏗️ Focused on **backend architecture**, RESTful APIs, and complex problem-solving.
-- 💳 Interested in **E-Commerce**, **FinTech**, and real-world software that serves communities.
 - 🤖 Actively exploring **Artificial Intelligence** and **Machine Learning**.
 - ☁️ Growing in **cloud engineering** and **distributed systems**.
 - 🌌 **Astronomy & space science** enthusiast.
